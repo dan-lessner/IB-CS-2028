@@ -4,9 +4,9 @@ def SearchThreeway (Co, Kde) :
     Count = 0
     R = len(Kde) - 1
     L = 0
-    while R != L: 
+    while R >= L:
         Count += 1
-        M = (R + L) / 2
+        M = (R + L) // 2
         Pokus = Kde[int(M)]
         if Pokus == Co:
             break
