@@ -7,7 +7,8 @@ def SearchThreeway (Co, Kde) :
     while R >= L:
         Count += 1
         M = (R + L) // 2
-        Pokus = Kde[int(M)]
+        print(M)
+        Pokus = Kde[M]
         if Pokus == Co:
             break
         elif Pokus > Co:
@@ -35,4 +36,6 @@ Size = len(Boxes)
 for Trial in Boxes[:Size] :
     Total += SearchThreeway(Trial,Boxes[:Size])
 
+print(len(Boxes))
 print(Size, Total/Size)
+print(SearchThreeway(1028,Boxes))
