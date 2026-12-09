@@ -7,14 +7,14 @@ def SearchThreeway (Co, Kde) :
     while R >= L:
         Count += 1
         M = (R + L) // 2
-        print(M)
+        #print(M)
         Pokus = Kde[M]
         if Pokus == Co:
             break
         elif Pokus > Co:
-            R = M
+            R = M - 1
         else:
-            L = M
+            L = M + 1
     return Count
 
 # implement this function to perform a two-way search, similar to the three-way search above
